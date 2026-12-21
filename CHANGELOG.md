@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v1.5.1 (2026-12-21)
+
+### Bug Fixes
+
+- **deps**: Pillow 13
+  ([`17f326a`](https://github.com/celine-eu/onboarding/commit/17f326a1e44810ae752783d741c5bebcfbf83869))
+
+
 ## v1.5.0 (2026-10-30)
 
 ### Features
